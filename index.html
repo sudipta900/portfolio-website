@@ -819,6 +819,26 @@
             transform: scale(1.05);
         }
 
+        .project-card p {
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        .project-card .project-tech {
+            color: #67e8f9;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .project-card .project-links {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
         /* Footer */
         .footer {
             background: rgba(3, 0, 20, 0.8);
@@ -1370,7 +1390,7 @@
                 <a href="https://www.instagram.com/sudip.ta_maiti?igsh=MWVrOXRhanRmNTl3dg==" target="_blank"><i class="fab fa-instagram"></i></a>
                 <!-- <a href="https://www.facebook.com/singer.bm.1" target="_blank"><i class="fab fa-facebook"></i></a> -->
                 <a href="https://x.com/Sudiptamaiti15" target="_blank"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.linkedin.com/in/sudipta-maiti-4153b2229" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.linkedin.com/in/sudipta-maiti-678b60222" target="_blank"><i class="fab fa-linkedin"></i></a>
                 <a href="https://github.com/sudipta900?tab=repositories" target="_blank"><i class="fab fa-github"></i></a>
             </div>
             
@@ -1392,7 +1412,7 @@
             <a href="https://www.instagram.com/sudip.ta_maiti?igsh=MWVrOXRhanRmNTl3dg==" target="_blank"><i class="fab fa-instagram"></i></a>
             <!-- <a href="https://www.facebook.com/singer.bm.1" target="_blank"><i class="fab fa-facebook"></i></a> -->
             <a href="https://x.com/Sudiptamaiti15" target="_blank"><i class="fab fa-twitter"></i></a>
-            <a href="https://www.linkedin.com/in/sudipta-maiti-4153b2229" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/sudipta-maiti-678b60222" target="_blank"><i class="fab fa-linkedin"></i></a>
             <a href="https://github.com/sudipta900?tab=repositories" target="_blank"><i class="fab fa-github"></i></a>
         </div>
     </div>
@@ -1407,7 +1427,7 @@
             <div class="hero-left">
                 <div class="role-box fade-in-up">
                     <i class="fas fa-sparkles"></i>
-                    <h1>Fullstack Developer</h1>
+                    <h1>AI &amp; ML | Full-Stack Developer</h1>
                 </div>
                 
                 <h1 class="hero-heading fade-in-left delay-200">
@@ -1415,7 +1435,7 @@
                 </h1>
                 
                 <p class="hero-description fade-in-left delay-400">
-                    Hi, I’m Sudipta — a Full Stack Developer passionate about transforming concepts into sleek, high-performing web apps. From design to deployment, I deliver solutions that work. Check out my portfolio below.
+                    Hi, I’m Sudipta — a B.Tech CSE (AI &amp; ML) student at Haldia Institute of Technology building full-stack web applications and explainable AI systems. Check out my portfolio below.
                 </p>
                 
                 <a href="#projects" class="cta-button fade-in-left delay-600">Learn more</a>
@@ -1434,7 +1454,7 @@
         <div class="floating-features">
             <div class="feature-bubble">
                 <i class="fas fa-code"></i>
-                <span>Full Stack</span>
+                <span>AI &amp; ML</span>
             </div>
             <div class="feature-bubble">
                 <i class="fas fa-mobile-alt"></i>
@@ -1516,6 +1536,25 @@
             </div>
         </div>
         
+                <div class="skill-category">
+            <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                <span>Python</span>
+            </div>
+            <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                <span>Java</span>
+            </div>
+            <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="Machine Learning">
+                <span>Machine Learning</span>
+            </div>
+            <div class="skill-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL">
+                <span>SQL</span>
+            </div>
+        </div>
+        
         <div class="skills-bg">
             <video autoplay loop muted playsinline>
                 <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4">
@@ -1529,28 +1568,34 @@
         
         <div class="projects-grid">
             <div class="project-card fade-in-up delay-200">
-                <img src="#" alt="calculator app">
-                <h3>+- Besic calculator app</h3>
-                <a href="calculator app\index.html" target="_self">View Project</a>
+                <img src="assets/lumina-xai.jpg" alt="Lumina XAI explainable AI for medical imaging">
+                <h3>Lumina XAI — Explainable AI for Medical Imaging</h3>
+                <p>Chest X-ray NORMAL/PNEUMONIA and brain MRI classification with Grad-CAM heatmaps showing which regions influenced the model’s prediction, plus downloadable research reports. Academic research prototype — not a diagnostic tool.</p>
+                <p class="project-tech">Python · MobileNetV2 · VGG16 · Grad-CAM · React.js · FastAPI · ONNX Runtime</p>
+                <div class="project-links">
+                    <a href="https://final-year-project-x402.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                    <a href="https://github.com/sudipta900/FINAL-YEAR-PROJECT" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
             </div>
             
             <div class="project-card fade-in-up delay-400">
-                <img src="#" alt="Currency Converter">
-                <h3>🚀 Currency Converter Using API</h3>
-                <a href="currency converter using api\index.html" target="_self">View Project</a>
+                <img src="assets/ss-supplement.jpg" alt="SS Supplement e-commerce website">
+                <h3>SS Supplement — E-commerce Website</h3>
+                <p>Full-stack supplement store with product categories, product pages, cart and checkout, discount/coupon functionality, Razorpay payments, and an admin panel. Led a four-member team.</p>
+                <p class="project-tech">React.js · Node.js · JavaScript · HTML · CSS · Razorpay</p>
+                <div class="project-links">
+                    <a href="https://www.sssupplement.com/" target="_blank" rel="noopener noreferrer">Live Site</a>
+                    <a href="https://github.com/sssuppliment2025-sys/ss-supplement-website" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
             </div>
         </div>
         <div class="projects-grid">
             <div class="project-card fade-in-up delay-200">
-                <img src="#" alt="TODO List">
-                <h3>TODO List</h3>
-                <a href="to do list\index.html" target="_self">View Project</a>
-            </div>
-            
-            <div class="project-card fade-in-up delay-400">
-                <img src="#" alt="Project 2">
-                <h3>🚀 Project 2</h3>
-                <a href="#" target="_self">View Project</a>
+                <h3>Currency Converter Using API</h3>
+                <p>Currency converter using a live exchange-rate API.</p>
+                <div class="project-links">
+                    <a href="currency converter using api/index.html" target="_self">View Project</a>
+                </div>
             </div>
         </div>
     </section>
@@ -1576,7 +1621,7 @@
                     <i class="fab fa-linkedin"></i>
                     <div class="contact-method-content">
                         <h4>LinkedIn</h4>
-                        <p><a href="https://linkedin.com/in/sudipta-maiti-4153b2229" target="_blank" rel="noopener noreferrer">sudipta-maiti-4153b2229</a></p>
+                        <p><a href="https://www.linkedin.com/in/sudipta-maiti-678b60222/" target="_blank" rel="noopener noreferrer">sudipta-maiti-678b60222</a></p>
                     </div>
                 </div>
                 
@@ -1613,7 +1658,7 @@
             
             <div class="footer-section">
                 <h3>Social Media</h3>
-                <a href="www.linkedin.com/in/sudipta-maiti-4153b2229" target="_blank">
+                <a href="https://www.linkedin.com/in/sudipta-maiti-678b60222/" target="_blank">
                     <i class="fab fa-linkedin"></i> LinkedIn
                 </a>
                 <!-- <a href="https://www.facebook.com/singer.bm.1" target="_blank">
@@ -1636,7 +1681,7 @@
         </div>
         
         <div class="footer-bottom">
-            <p>&copy; 2024 Sudipta Maiti. All rights reserved.</p>
+            <p>&copy; 2026 Sudipta Maiti. All rights reserved.</p>
         </div>
     </footer>
 
