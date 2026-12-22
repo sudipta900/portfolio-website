@@ -425,6 +425,12 @@
         .skill-item i { font-size:42px; color:#67e8f9; margin-bottom:10px; display:block; }
         .resume-frame { width:min(900px,94vw); height:78vh; border:1px solid rgba(129,140,248,.45); border-radius:14px; background:white; margin:24px auto 0; display:block; }
     </style>
+
+    <style>
+        .resume-preview { display:block; width:min(820px,100%); height:auto; margin:24px auto 0; border-radius:12px; border:1px solid rgba(129,140,248,.45); box-shadow:0 16px 40px rgba(0,0,0,.45); }
+        .resume-actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:18px; }
+        @media (max-width:640px){ .resume-container{padding:20px 12px !important;} .resume-description{font-size:15px !important;} .download-btn{width:100%; text-align:center; box-sizing:border-box;} }
+    </style>
 </head>
 <body>
     <!-- Floating Stars -->
@@ -497,7 +503,7 @@
             <a href="Sudipta_Maiti_Resume.pdf" download class="download-btn">
                 <i class="fas fa-download"></i> Download Resume
             </a>
-            <iframe class="resume-frame" src="Sudipta_Maiti_Resume.pdf" title="Sudipta Maiti Resume"></iframe>
+            <a href="Sudipta_Maiti_Resume.pdf" target="_blank" rel="noopener noreferrer"><img class="resume-preview" src="assets/resume.jpg" alt="Sudipta Maiti Resume"></a>
         </div>
     </section>
 
