@@ -1322,6 +1322,17 @@
             animation-delay: 0.8s;
         }
     </style>
+
+    <style>
+        /* Attractive theme refresh */
+        body { background: radial-gradient(1200px 600px at 15% -10%, rgba(34,211,238,.28), transparent 60%), radial-gradient(1000px 700px at 90% 0%, rgba(217,70,239,.22), transparent 55%), linear-gradient(180deg,#050816 0%,#0b1026 45%,#120a2e 100%) !important; }
+        .section-title { background: linear-gradient(90deg,#22d3ee,#818cf8,#e879f9) !important; -webkit-background-clip:text !important; background-clip:text !important; }
+        .project-card, .skill-item { background: linear-gradient(160deg, rgba(34,211,238,.10), rgba(129,140,248,.10) 55%, rgba(232,121,249,.10)) !important; border:1px solid rgba(129,140,248,.35) !important; box-shadow: 0 10px 30px rgba(0,0,0,.35); backdrop-filter: blur(8px); }
+        .project-card:hover, .skill-item:hover { border-color: rgba(34,211,238,.8) !important; box-shadow: 0 16px 40px rgba(34,211,238,.25) !important; }
+        .project-card a, .cta-button, .download-btn, .email-btn { background: linear-gradient(90deg,#0891b2,#6366f1,#c026d3) !important; }
+        .skill-item i { font-size:42px; color:#67e8f9; margin-bottom:10px; display:block; }
+        .resume-frame { width:min(900px,94vw); height:78vh; border:1px solid rgba(129,140,248,.45); border-radius:14px; background:white; margin:24px auto 0; display:block; }
+    </style>
 </head>
 <body>
     <!-- Starry Background -->
@@ -1470,95 +1481,26 @@
     <!-- Skills Section -->
     <section id="skills" class="skills">
         <h2 class="section-title fade-in-up">My Skills</h2>
-        
         <div class="skill-category">
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
-                <span>HTML</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
-                <span>CSS</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
-                <span>JavaScript</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
-                <span>React</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js">
-                <span>Next.js 14</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
-                <span>Node.js</span>
-            </div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"><span>Java</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++"><span>C++</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"><span>Python</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL"><span>SQL</span></div>
+            <div class="skill-item"><i class="fas fa-diagram-project"></i><span>Data Structures</span></div>
+            <div class="skill-item"><i class="fas fa-code-branch"></i><span>Algorithms</span></div>
         </div>
-        
         <div class="skill-category">
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript">
-                <span>TypeScript</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" alt="Redux">
-                <span>Redux</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
-                <span>MongoDB</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express.js">
-                <span>Express.js</span>
-            </div>
+            <div class="skill-item"><i class="fas fa-cubes"></i><span>OOP</span></div>
+            <div class="skill-item"><i class="fas fa-database"></i><span>DBMS</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"><span>HTML</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"><span>CSS</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"><span>JavaScript</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React.js"><span>React.js</span></div>
         </div>
-        
         <div class="skill-category">
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
-                <span>Git</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS">
-                <span>Tailwind CSS</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
-                <span>Bootstrap</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
-                <span>VS Code</span>
-            </div>
-        </div>
-        
-                <div class="skill-category">
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
-                <span>Python</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
-                <span>Java</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="Machine Learning">
-                <span>Machine Learning</span>
-            </div>
-            <div class="skill-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL">
-                <span>SQL</span>
-            </div>
-        </div>
-        
-        <div class="skills-bg">
-            <video autoplay loop muted playsinline>
-                <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4">
-            </video>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"><span>Node.js</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"><span>Git</span></div>
+            <div class="skill-item"><i class="fas fa-plug"></i><span>REST APIs</span></div>
         </div>
     </section>
 
@@ -1596,6 +1538,62 @@
                 <div class="project-links">
                     <a href="currency converter using api/index.html" target="_self">View Project</a>
                 </div>
+            </div>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card fade-in-up delay-200">
+                <h3>Phishing Email Detection</h3>
+                <p>Web app to detect phishing emails, with a separate frontend and backend.</p>
+                <div class="project-links">
+                    <a href="https://phishing-email-detection-lac.vercel.app" target="_blank" rel="noopener noreferrer">Live Site</a>
+                    <a href="https://github.com/sudipta900/Phishing-email-detection" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+            <div class="project-card fade-in-up delay-400">
+                <h3>Simple Social Media</h3>
+                <p>Simple photo gallery / social media app with frontend and backend.</p>
+                <p class="project-tech">JavaScript</p>
+                <div class="project-links">
+                    <a href="https://simple-social-media-cyan.vercel.app" target="_blank" rel="noopener noreferrer">Live Site</a>
+                    <a href="https://github.com/sudipta900/simple-social-media" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card fade-in-up delay-200">
+                <h3>Backend Codes — MERN</h3>
+                <p>Backend learning codes: server, routes and APIs with Node.js.</p>
+                <p class="project-tech">JavaScript · Node.js</p>
+                <div class="project-links"><a href="https://github.com/sudipta900/Backend_codes_MERN" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+            </div>
+            <div class="project-card fade-in-up delay-400">
+                <h3>DSA Practice</h3>
+                <p>Data structures practice in C++ — arrays, queues, trees, graphs and more.</p>
+                <p class="project-tech">C++ · Data Structures</p>
+                <div class="project-links"><a href="https://github.com/sudipta900/DSA-Practice" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+            </div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card fade-in-up delay-200">
+                <h3>ML In-house Programme</h3>
+                <p>Machine learning practice notebooks, including data plotting basics.</p>
+                <p class="project-tech">Python · Jupyter Notebook</p>
+                <div class="project-links"><a href="https://github.com/sudipta900/ML-inhouse-programme" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+            </div>
+            <div class="project-card fade-in-up delay-400">
+                <h3>SIH 2025</h3>
+                <p>Smart India Hackathon 2025 project website.</p>
+                <p class="project-tech">HTML · CSS</p>
+                <div class="project-links"><a href="https://github.com/sudipta900/SIH2025" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+            </div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card fade-in-up delay-200">
+                <h3>Portfolio Website</h3>
+                <p>This portfolio website, built with HTML, CSS and JavaScript.</p>
+                <p class="project-tech">HTML · CSS · JavaScript</p>
+                <div class="project-links"><a href="https://github.com/sudipta900/portfolio-website" target="_blank" rel="noopener noreferrer">GitHub</a></div>
             </div>
         </div>
     </section>
